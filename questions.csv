@@ -1,0 +1,47 @@
+question,option_a,option_b,option_c,option_d,answer,difficulty,topic
+
+"What is the correct file extension for Python files?",".pt",".py",".python",".pyt",b,Beginner,Basics
+"Which function is used to display output in Python?","input()","print()","display()","output()",b,Beginner,Basics
+"Which symbol is used for a single-line comment in Python?","//","#","/*","--",b,Beginner,Basics
+"What is the data type of the value 10?","float","str","int","bool",c,Beginner,Data Types
+"What is the data type of the value 3.14?","int","float","str","list",b,Beginner,Data Types
+"Which of the following is a Boolean value in Python?","True","Yes","1","On",a,Beginner,Data Types
+"What is the result of 10 // 3?","3.33","3","1","4",b,Beginner,Operators
+"What is the result of 2 ** 3?","6","8","9","5",b,Beginner,Operators
+"Which operator checks whether two values are equal?","=","!=","==",">",c,Beginner,Operators
+"What does input() return by default?","int","float","str","bool",c,Beginner,Input and Output
+"Which of the following creates a list?","(1, 2, 3)","{1, 2, 3}","[1, 2, 3]","<1, 2, 3>",c,Beginner,Lists
+"What is the index of the first element in a Python list?","1","-1","0","2",c,Beginner,Lists
+"Which method adds an element to the end of a list?","add()","append()","insert_end()","extend_one()",b,Beginner,Lists
+"Which data structure stores key-value pairs?","List","Tuple","Dictionary","String",c,Beginner,Dictionaries
+"Which of these data types is immutable?","List","Dictionary","Set","Tuple",d,Beginner,Data Types
+"Which function returns the number of elements in a list?","count()","size()","len()","length()",c,Beginner,Basics
+"Which keyword is used to define a function?","function","def","fun","define",b,Beginner,Functions
+"Which loop is commonly used to iterate over a sequence?","for","switch","case","repeat",a,Beginner,Loops
+"What does range(5) generate?","Numbers from 1 to 5","Numbers from 0 to 5","Numbers from 0 to 4","Only the number 5",c,Beginner,Loops
+"Which keyword is used to stop a loop immediately?","skip","stop","continue","break",d,Beginner,Loops
+"Which keyword handles an exception in Python?","catch","except","error","finally",b,Intermediate,Exception Handling
+"What does the continue statement do inside a loop?","Stops the entire program","Skips the current iteration","Restarts the program","Exits the function",b,Intermediate,Loops
+"Which function returns both the index and value while iterating over a sequence?","zip()","range()","enumerate()","map()",c,Intermediate,Functions
+"What is the output of [x * 2 for x in [1, 2, 3]]?","[1, 2, 3]","[2, 4, 6]","[1, 4, 9]","[2, 3, 4]",b,Intermediate,List Comprehension
+"What does the get() method of a dictionary do?","Deletes a key","Returns the value for a key, with an optional default","Adds a new list","Sorts dictionary keys",b,Intermediate,Dictionaries
+"What is the purpose of the finally block in exception handling?","Runs only when an exception occurs","Runs only when no exception occurs","Runs whether an exception occurs or not","Stops exception handling",c,Intermediate,Exception Handling
+"Which statement correctly opens a file using a context manager?","open('data.txt') as file:","with open('data.txt') as file:","file with open('data.txt'):","open with('data.txt'):",b,Intermediate,File Handling
+"What does json.load(file) do?","Writes Python data into a JSON file","Reads JSON data from a file","Deletes a JSON file","Converts JSON into CSV",b,Intermediate,JSON
+"What is the purpose of a lambda function?","To define an anonymous function","To create a class","To handle exceptions","To open files",a,Intermediate,Functions
+"Which list method sorts the original list in place?","sorted()","order()","sort()","arrange()",c,Intermediate,Lists
+"What does *args allow a function to accept?","Only keyword arguments","A variable number of positional arguments","Only integer arguments","A single list argument",b,Intermediate,Functions
+"What is the purpose of the __init__() method in a class?","To delete an object","To initialise an object's attributes","To print an object","To import a module",b,Intermediate,OOP
+"Which keyword is used to inherit from a parent class?","inherits","extends","super","No special keyword; the parent class is placed in parentheses",d,Intermediate,OOP
+"What is the output of len(set([1, 1, 2, 3]))?","4","3","2","1",b,Intermediate,Sets
+"Which method removes and returns the last element from a list?","remove()","delete()","pop()","clear()",c,Intermediate,Lists
+"What is a generator in Python?","A function that returns values using yield","A function that only returns strings","A class that stores files","A module that creates classes",a,Advanced,Generators
+"Which method is part of Python's iterator protocol?","__start__()","__next__()","__loop__()","__repeat__()",b,Advanced,Iterators
+"What is a decorator commonly used for?","Deleting a function","Modifying or extending a function's behaviour without changing its original code","Converting a list into a tuple","Stopping a loop",b,Advanced,Decorators
+"What does super() commonly allow a subclass to do?","Delete its parent class","Access methods of its parent class","Create a new module","Stop inheritance",b,Advanced,OOP
+"What is method overriding in Python?","Defining a method in a subclass with the same name as a parent method","Deleting a parent method","Calling a method repeatedly","Creating two objects with the same name",a,Advanced,OOP
+"What is a closure in Python?","A function that remembers variables from its enclosing scope","A function that always returns None","A class without methods","A loop that never ends",a,Advanced,Functions
+"What is the main purpose of a context manager?","To manage setup and cleanup of resources","To sort dictionary values","To create global variables","To replace all exceptions",a,Advanced,Context Managers
+"What is the average time complexity of dictionary key lookup in Python?","O(n)","O(log n)","O(1)","O(n²)",c,Advanced,Data Structures
+"What happens when a recursive function has no proper base case?","It automatically becomes a loop","It may continue calling itself until a recursion error occurs","It always returns zero","Python converts it into a generator",b,Advanced,Recursion
+"Which statement about Python's Global Interpreter Lock (GIL) in traditional CPython builds is generally correct?","It allows multiple threads to execute Python bytecode simultaneously without restriction","It prevents all use of threads","It generally allows only one thread at a time to execute Python bytecode","It makes multiprocessing impossible",c,Advanced,Concurrency
